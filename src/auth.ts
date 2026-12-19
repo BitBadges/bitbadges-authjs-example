@@ -1,5 +1,5 @@
 import NextAuth from 'next-auth';
-import { BitBadgesNextAuth as BitBadges } from 'bitbadgesjs-sdk';
+import { BitBadgesNextAuth as BitBadges } from '@/providers/bitbadges';
 
 export const { handlers, signIn, signOut, auth } = NextAuth({
     providers: [
